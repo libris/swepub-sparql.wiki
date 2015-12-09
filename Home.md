@@ -1,3 +1,5 @@
+[[Instruktioner för datauttag]]
+
 ## SwePubs regler
 ### Deduplicering
 För att identifiera posterna i SwePub som dubbletter eller enskilda poster matchas alla poster mot en [[samling regler|Dedupliceringsregler]]. Reglerna ger olika poäng, och när alla regler körts summeras poängen. Blir summan över 1,1 anses posterna vara dubbletter och om poängen är lägre än 0,8 anses de vara enskilda poster.

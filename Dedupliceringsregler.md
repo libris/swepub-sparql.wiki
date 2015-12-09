@@ -1,6 +1,6 @@
-
+Här är en lista över de dedupliceringsregler som används inom SwePub för analys och bibliometri.
 ## Same URI match
-### Viktning
+*** Viktning ***
 1,01
 ### Beskrivning
 Matchar poster med samma identifierare från MODS-formatet.

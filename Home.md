@@ -12,3 +12,6 @@ I den händelse poängen kommer mellan 0,8 och 1,1 så behöver någon titta på
 
 # Vanliga frågor:
 [[Hur får jag ut en referenslista / publikationslista?]]
+[[Hur formulerar jag mina SPARQL-frågor?]]
+[[All data är ju fraktionerad. Hur får jag ut riktiga poster med flervärdesfält?]]
+

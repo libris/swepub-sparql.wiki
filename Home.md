@@ -1,6 +1,6 @@
 [[Instruktioner för datauttag]]   
-[[Auktoritetsregister över publiceringskanaler]]   
-[[Auktoritetsregister över organisationer]]   
+[[Auktoritetsregister]]   
+
 
 ## SwePubs regler
 ### Deduplicering

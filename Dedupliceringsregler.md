@@ -271,7 +271,7 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 ### Viktning
 –	
 ### SPARQL-query
-[SPARQL-query]()
+[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/SamePublicationAs%20and%20SameCreativeWork%20without%20relatedItem.sparql)
 
 
 
@@ -279,7 +279,7 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 ### Viktning
 –	
 ### SPARQL-query
-[SPARQL-query]()
+[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/SamePublicationAs%20and%20SameCreativeWork%20with%20matching%20weight.sparql)
 
 
 ## SameCreativeWork based on Channels list	 
@@ -287,4 +287,4 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 –	
 ## Beskrivnin
 ### SPARQL-query
-[SPARQL-query]()
+[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/SameCreativeWork%20based%20on%20Channels%20list.sparql)

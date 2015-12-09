@@ -1,2 +1,2 @@
 # Vanliga frågor:
-[Hur får jag ut en referenslista / publikationslista?]
+[[Hur får jag ut en referenslista / publikationslista?]]

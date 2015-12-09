@@ -5,7 +5,6 @@ Här listas alla dedupliceringsregler.
 1,01
 ### Beskrivning
 Matchar poster med samma identifierare från MODS-formatet.
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Abstract%20Languages)
 [SPARQL-query]()
 
 ## Same ISBN match	

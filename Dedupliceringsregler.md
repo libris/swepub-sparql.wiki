@@ -25,76 +25,26 @@ Här är en lista över de dedupliceringsregler som används inom SwePub för an
  |
 | DOI match weight for non-KON publication type| 0,85	
 | DOI-matchning för icke konferensbidrag. | [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/DOI%20match%20weight%20for%20non-KON%20publication%20type.sparql) |
+| Same DOI/Scopus/PMID match conflicts with ISI|-0,9 | Ger minuspoäng om DOI, Scopus eller PM id matchar men inte ISI-id. | [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20DOI-Scopus-PMID%20match%20conflicts%20with%20ISI.sparql)
+ |
+| DOI match weight for KON publication type | 0,4 | DOI-matchning för konferensbidrag. | [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/DOI%20match%20weight%20for%20KON%20publication%20type.sparql) |
+| Same Creator Count| 0,1 | Samma antal upphovsmän, men bara om där föreligger någon annan typ av matchning. | [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20Creator%20Count.sparql) |
+| ISBN match weight for BOK publication type| | ISBN-matchning för poster med SVEP-kategori “bok”.| [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/ISBN%20match%20weight%20for%20BOK%20publication%20type.sparql) |
+| ISBN match weight for non-BOK publication type | 0,5 delat med antalet överensstämmande ISBN | ISBN-matchning för poster som inte har SVEP-kategori “bok”. | [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/DOI%20match%20weight%20for%20non-KON%20publication%20type.sparql)|
+| Same Author Local ID match| 0,2 delat med antalet författare| Matchning på lokalt användar-id. | [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20Author%20Local%20ID%20match.sparql)
+ |
+| Same ISI/Scopus/PMID match conflicts with DOI| -0,7 | Posterna matchar på ISI-id, Scopus-id eller PM-id, men inte på DOI. | |
 | | | | |
 | | | | |
-
 | | | | |
-
-## Same DOI/Scopus/PMID match conflicts with ISI	
+| | | | |
+| | | | |
+| | | | |
+## 	
 ### Viktning
--0,9	
-### Beskrivning
-Ger minuspoäng om DOI, Scopus eller PM id matchar men inte ISI-id.
-### SPARQL-query
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20DOI-Scopus-PMID%20match%20conflicts%20with%20ISI.sparql)
 
-## DOI match weight for KON publication type	
-### Viktning
-0,4	
-### Beskrivning
-DOI-matchning för konferensbidrag.
-### SPARQL-query
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/DOI%20match%20weight%20for%20KON%20publication%20type.sparql)
-
-
-
-## Same Creator Count	
-### Viktning
-0,1	
-### Beskrivning
-Samma antal upphovsmän, men bara om där föreligger någon annan typ av matchning.
-
-### SPARQL-query
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20Creator%20Count.sparql)
-
-
-
-## ISBN match weight for BOK publication type	
-### Viktning
-Se beskrivning
-### Beskrivning
-ISBN-matchning för poster med SVEP-kategori “bok”.
-
-### SPARQL-query
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/ISBN%20match%20weight%20for%20BOK%20publication%20type.sparql)
-
-
-
-## ISBN match weight for non-BOK publication type	
-### Viktning
-0,5 delat med antalet överensstämmande ISBN	
-### Beskrivning
-ISBN-matchning för poster som inte har SVEP-kategori “bok”.
-### SPARQL-query
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/DOI%20match%20weight%20for%20non-KON%20publication%20type.sparql)
-
-
-
-## Same Author Local ID match	
-### Viktning
-0,2 delat med antalet författare	
-### Beskrivning
-Matchning på lokalt användar-id.
-### SPARQL-query
-[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20Author%20Local%20ID%20match.sparql)
-
-
-
-## Same ISI/Scopus/PMID match conflicts with DOI	
-### Viktning
--0,7	
 ### Beskrivning 
-Posterna matchar på ISI-id, Scopus-id eller PM-id, men inte på DOI.
+
 ### SPARQL-query
 [SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Rules/Deduplication/Same%20ISI-Scopus-PMID%20match%20conflicts%20with%20DOI.sparql)
 

@@ -5,77 +5,78 @@ Här listas alla dedupliceringsregler.
 1,01
 ### Beskrivning
 Matchar poster med samma identifierare från MODS-formatet.
-### SPARQL-query
+[SPARQL-query](https://github.com/libris/swepub-sparql/blob/master/sparqls/Abstract%20Languages)
+[SPARQL-query]()
 
 ## Same ISBN match	
 ### Viktning
 –	
 ### Beskrivning
 Regel som konstaterar ISBN-match och genererar triplar om detta. Ger ingen viktning.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Alternative Sub Title match	
 ### Viktning
 Antal tecken i alternativ undertitel, inklusive whitespace, delat med 100. Blir kvoten större än 0,3 returneras 0,3.
 ### Beskrivning
  Matchar alternativa undertitlar.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Patent Number	
 ### Viktning
 0,9	
 ### Beskrivning
 Matchar på patentnummer.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same ISI match	
 ### Viktning
 0,9	
 ### Beskrivning
 Matchar på ISI-Id
-### SPARQL-query
+[SPARQL-query]()
 
 ## Identifiable record tagging	
 ### Viktning
 —	
 ### Beskrivning
 Lägger till tripel om att posten har en identifierare i form av ISBN, ISI-id, DOI, patentnummer, pmid, eller Scopus-id. Ger ingen vikt.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Scopus ID match	
 ### Viktning
 0,9	
 ### Beskrivning
 Posterna har identiska Scpous-id:n.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Alternative Title match	
 ### Viktning
 Antal tecken i alternativ titel, inklusive whitespace, delat med 100. Blir kvoten större än 0,5 returneras  0,5	
 ### Beskrivning
 Posternas 15 första tecknen i alternativtitlarna är identiska.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same PM ID match	
 ### Viktning
 0,9	
 ### Beskrivning
 PM ID överrenstämmer.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Sub-Title match	
 ### Viktning 
 Antal tecken i undertitel, inklusive whitespace, delat med 100. Blir kvoten större än 0,5 returneras 0,5	
 ### Beskrivning
 Posternas 15 första tecknen i undertitlarna är identiska.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Title match
 ### Viktning
 Antal tecken i normaliserad titel delat med 100. Blir kvoten större än 0,9 returneras 0,9. BLir kvoten mindre än 0,5 returneras 0,5	
 ### Beskrivning
 De första 15 tecknen i den normaliserade titeln överrensstämmer.
-### SPARQL-query
+[SPARQL-query]()
 
 
 ## Creator Count shortcutting	
@@ -83,21 +84,21 @@ De första 15 tecknen i den normaliserade titeln överrensstämmer.
 –	
 ### Beskrivning
 Lägger till uppgift om antalet upphovsmän i SwePub-ontologin.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same DOI match	
 ### Viktning
 –	
 ### Beskrivning
 Konstaterar DOI-matchning.
-### SPARQL-query
+[SPARQL-query]()
 
 ## Same Publication Year match	
 ### Viktning
 0,11	
 ### Beskrivning
 Matchar publiceringsår.
-### SPARQL-query
+[SPARQL-query]()
 
 
 ## DOI match weight for non-KON publication type	
@@ -105,12 +106,14 @@ Matchar publiceringsår.
 0,85	
 ### Beskrivning
 DOI-matchning för icke konferensbidrag.
+[SPARQL-query]()
+
 ## Same DOI/Scopus/PMID match conflicts with ISI	
 ### Viktning
 -0,9	
 ### Beskrivning
 Ger minuspoäng om DOI, Scopus eller PM id matchar men inte ISI-id.
-### SPARQL-query
+[SPARQL-query]()
 
 ## DOI match weight for KON publication type	
 ### Viktning
@@ -118,7 +121,7 @@ Ger minuspoäng om DOI, Scopus eller PM id matchar men inte ISI-id.
 ### Beskrivning
 DOI-matchning för konferensbidrag.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -128,7 +131,7 @@ DOI-matchning för konferensbidrag.
 ### Beskrivning
 Samma antal upphovsmän, men bara om där föreligger någon annan typ av matchning.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -138,7 +141,7 @@ Se beskrivning
 ### Beskrivning
 ISBN-matchning för poster med SVEP-kategori “bok”.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -148,7 +151,7 @@ ISBN-matchning för poster med SVEP-kategori “bok”.
 ### Beskrivning
 ISBN-matchning för poster som inte har SVEP-kategori “bok”.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -158,7 +161,7 @@ ISBN-matchning för poster som inte har SVEP-kategori “bok”.
 ### Beskrivning
 Matchning på lokalt användar-id.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -168,7 +171,7 @@ Matchning på lokalt användar-id.
 ### Beskrivning 
 Posterna matchar på ISI-id, Scopus-id eller PM-id, men inte på DOI.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -178,7 +181,7 @@ Posterna matchar på ISI-id, Scopus-id eller PM-id, men inte på DOI.
 ### Beskrivning
 Samma författarnamn, men också publikationsår, organisation (som levererat posten) och swpa_m:publicationTypeCode plus annan typ av matchning.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -188,7 +191,7 @@ Samma författarnamn, men också publikationsår, organisation (som levererat po
 ### Beskrivning
 Publikationskanalen är densamma.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -198,7 +201,7 @@ Publikationskanalen är densamma.
 ### Beskrivning
 Start- och slutsida överrensstämmer. Förutsätter tidigare matchningar.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 ## Same RelatedItem match	
@@ -207,7 +210,7 @@ Start- och slutsida överrensstämmer. Förutsätter tidigare matchningar.
 ### Beskrivning
 Redan tidigare matchande poster som har samma RelatedItem men som inte är publicerade i listan över publikationskanaler.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -217,7 +220,7 @@ Redan tidigare matchande poster som har samma RelatedItem men som inte är publi
 ### Beskrivning
 Konstaterar att posten matchar någon annan post.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -225,7 +228,7 @@ Konstaterar att posten matchar någon annan post.
 ### Viktning
 –	
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -235,7 +238,7 @@ Konstaterar att posten matchar någon annan post.
 ### Beskrivning
 Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till datakvalitetsnivå 3.
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -243,7 +246,7 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 ### Viktning
 –	
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -251,7 +254,7 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 ### Viktning
 –	
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 
@@ -259,7 +262,7 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 ### Viktning
 –	
 ### SPARQL-query
-
+[SPARQL-query]()
 
 
 ## SameCreativeWork based on Channels list	 
@@ -267,4 +270,4 @@ Märker upp alla poster färdiga för deduplicering. Dessa måste nå upp till d
 –	
 ## Beskrivnin
 ### SPARQL-query
-
+[SPARQL-query]()

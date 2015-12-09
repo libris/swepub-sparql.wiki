@@ -1,4 +1,3 @@
-Här listas alla dedupliceringsregler. 
 
 ## Same URI match
 ### Viktning

@@ -14,7 +14,7 @@ Relationer
 ### Skapa API av sökfråga
 Ett API skapas enklast baserat på en utsökning som görs i utsökningsformuläret.
 
-1. SPARQL-sökfrågan som ligger till grund för en utsökning visas på resultatsidan under fliken Sökfråga.
+1. SPARQL-frågan som ligger till grund för en utsökning visas på resultatsidan under fliken Avancerad utsökning.
 2. Kopiera sökfrågan och koda den till en URL, till exempel på http://meyerweb.com/eric/tools/dencoder/.
 3. Lägg till följande i början på den skapade URL:en:  http://user:pw@virhp07.libris.kb.se/sparql-auth?query=
 4. Lägg till följande i slutet på den skapade URL:en: &format=text%2Fcsv
@@ -32,8 +32,7 @@ Ett API skapas enklast baserat på en utsökning som görs i utsökningsformulä
 * application/rdf+xml
 
 ### Skapa sökfråga
-Som underlag för att skapa egna sökfrågor för mer riktade analyser beskrivs delar av datamodellen. Den är strukturerad så att modellen i sin helhet har brutits ner i mindre delar. Varje del fokuserar på ett dataelement och visar praktiska exempel på hur en sökfråga skapas för den specifika delen av data. Se sidan Datamodell för en översikt.
-
+Som underlag för att skapa egna sökfrågor för mer riktade analyser beskrivs delar av datamodellen. Den är strukturerad så att modellen i sin helhet har brutits ner i mindre delar. Varje del fokuserar på ett dataelement och visar praktiska exempel på hur en sökfråga skapas för den specifika delen av data. Se [Datamodell](http://www.kb.se/libris/SwePub/Datamodell/) för en översikt.
 
 #### Organisationer och deras poster
 

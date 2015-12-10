@@ -1,5 +1,5 @@
 [[Instruktioner för datauttag]]   
-[[Auktoritetsregister]]   
+[[Auktoritetsregister över publiceringskanaler och organisationer]]   
 
 
 ## SwePubs regler

@@ -10,9 +10,10 @@ Hamnar poängen i spannet mellan 0,8 och 1,1 behöver någon manuellt granska po
 
 [[Dedupliceringsregler]]
 
-## Feltyper
+## Feltyper  
+Information kommer.
 
-## Vanliga frågor:
+## Vanliga frågor
 [[Hur får jag ut en referenslista eller publikationslista?]]   
 [[Hur formulerar jag mina SPARQL-frågor?]]   
 [[All data är fraktionerad. Hur får jag ut poster med flervärdesfält?]]   

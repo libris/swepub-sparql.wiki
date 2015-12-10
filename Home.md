@@ -13,7 +13,7 @@ I den händelse poängen hamnar i spannet mellan 0,8 och 1,1 behöver någon man
 ## Feltyper
 
 # Vanliga frågor:
-[[Hur får jag ut en referenslista / publikationslista?]]   
+[[Hur får jag ut en referenslista eller publikationslista?]]   
 [[Hur formulerar jag mina SPARQL-frågor?]]   
 [[All data är fraktionerad. Hur får jag ut poster med flervärdesfält?]]   
 

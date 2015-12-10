@@ -1,4 +1,4 @@
-Det finns många sätt att hantera detta. SwePubprojektet använder idag två:
+Det finns många sätt att hantera detta på. SwePubprojektet använder idag två:
 
 #### Lokalt datalager
 Den första lösningen bygger på att man ser query-resultatet som en grund för ett lokalt datalager och flyttar över resultatet till tabeller i en lokal relationsdatabas. Det här används för att få ut data till webbversionen av analysverktyget SpotFire, som vi erbjuder alla deltagande organisationer med poster i SwePub.

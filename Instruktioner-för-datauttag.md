@@ -7,9 +7,10 @@ SPARQL Query Editor: href=http://virhp07.libris.kb.se/sparql-auth
 
 Listor på förenklade MODS-element med benämningar och kommentarer:
 
-Klass
-Attribut
-Relationer
+* Klass  
+* Attribut  
+* Relationer  
+
 
 ### Skapa API av sökfråga
 Ett API skapas enklast baserat på en utsökning som görs i utsökningsformuläret.
@@ -36,7 +37,7 @@ Som underlag för att skapa egna sökfrågor för mer riktade analyser beskrivs 
 
 #### Organisationer och deras poster
 
-##### Datamodell baserad på originaldata i MODS format
+##### Datamodell baserad på originaldata i MODS-format
 ![]
 (https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_raw_model.png)
 
@@ -70,7 +71,7 @@ LIMIT 100
 | Record__oai_DiVA_org_su107994_1 |	“su” |
 | Record__oai_lup_lub_lu_se_4696391_1 |	“lu” |
 
-#### Förkortad datamodell baserad på originaldata i MODS format
+#### Förkortad datamodell baserad på originaldata i MODS-format
 
 ![](https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_shortcutted_model.png)
 
@@ -102,7 +103,7 @@ LIMIT 100
 | Record__oai_lup_lub_lu_se_4696391_1 |	“lu” |
 | Record__oai_lup_lub_lu_se_4690774_1 |	“lu” |
 
-####Förenklad datamodell baserad på sökfråga i MODS format
+####Förenklad datamodell baserad på sökfråga i MODS-format
 
 ![](https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_enriched_model.png)
 

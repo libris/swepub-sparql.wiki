@@ -1,12 +1,11 @@
-I SwePub söktjänst (http://swepub.kb.se) finns möjligheten att ta fram en referenslista under Skapa referenser.
+I SwePub söktjänst (http://swepub.kb.se) finns möjligheten att ta ut en referenslista från träfflistan eller i enskilda bibliografiska poster via Skapa referenser.
 
 Uppgifterna som behövs för att skapa referenser finns även i SwePub för analys och bibliometri. Gör så här för att skapa ett dataunderlag till en publikationslista:
 
-Gå till http://bibliometri.swepub.kb.se. Börja med att göra en utsökning på forskarnamn (Upphov/namn) eller ORCID.
-
-Från formulärsidan klicka på fliken Avancerad utsökning.
-
-Klistra in följande element i sökfrågan under SELECT DISTINCT efter ?_subject:
+* Gå till http://bibliometri.swepub.kb.se. 
+* Börja med att göra en utsökning på personnamn (Upphov/namn) eller ORCID.
+* Klicka på fliken Avancerad utsökning på formulärsidan.
+* Klistra in följande element i sökfrågan under SELECT DISTINCT efter ?_subject:
 
 ````
 ?_issn
@@ -18,7 +17,7 @@ Klistra in följande element i sökfrågan under SELECT DISTINCT efter ?_subject
 ?_startPage
 ?_endPage
 ````
-Ersätt sedan  ````OPTIONAL { ?Mods swpa_m:titleValueRelatedItem ?_channel }````
+* Ersätt sedan  ````OPTIONAL { ?Mods swpa_m:titleValueRelatedItem ?_channel }````
 med följande element:
 ````
 #START<?_isbn>
@@ -85,7 +84,7 @@ OPTIONAL
 ?Detail2 mods_m:type "issue"^^xsd:string .
 }
 
-Efter OPTIONAL { ?Mods swpa_m:oaType ?_OA }
+* Efter OPTIONAL { ?Mods swpa_m:oaType ?_OA }
 lägg till:
 
 ?Mods modsm:hasName ?Name . 
@@ -94,8 +93,8 @@ lägg till:
 #END<?_name>
 ````
 
-Klicka på Visa.
+* Klicka på Visa.
 
-Via förhandsgranskningen kan du kontrollera att du fick med alla viktiga fält till referenslistan. Kom ihåg att förhandsgranskningen endast visar de hundra första raderna av resultatet.
+Via förhandsgranskningen på formulärsidan kan du kontrollera att du fick med alla viktiga fält till referenslistan. Kom ihåg att förhandsgranskningen endast visar de hundra första raderna av resultatet.
 
-Exportera filen för att bearbeta dina referenser vidare i ett valfritt referenshanteringsprogram.
+* Exportera filen för att bearbeta dina referenser vidare i ett valfritt referenshanteringsprogram.

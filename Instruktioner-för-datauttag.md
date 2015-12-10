@@ -5,7 +5,7 @@ SwePub stödjer i dagsläget utsökning av originaldata. Utsökning av kvalitets
 Data i SwePub är fritt tillgängligt för åtkomst och återanvändning. Data höstas in enligt SwePub MODS-format och utsökningar mappas från MODS XML. SPARQL endpoint: href=http://user:pw@virhp07.libris.kb.se/sparql-auth. För tillfällig inloggning ange användarnamn ‘user1’ och lösenord ‘guest’. För egna inloggningsuppgifter kontakta Libris kundservice. 
 SPARQL Query Editor: href=http://virhp07.libris.kb.se/sparql-auth
 
-Listor på förenklade MODS-element med benämningar och kommentarer:
+Lista över förenklade MODS-element med benämningar och kommentarer:
 
 * Klass  
 * Attribut  
@@ -22,7 +22,7 @@ Ett API skapas enklast baserat på en utsökning som görs i utsökningsformulä
 5. Ange önskat format genom att byta ut det fetmarkerade ‘text’ och ‘csv’ enligt alternativen i Lista på tillgängliga format.
 6. Testa API:et genom att klistra in URL:en i webbläsaren eller använd en HTTP-klient för integration med lokalt system. 
 
-### Lista på tillgängliga format
+### Lista över tillgängliga format
 * text/html
 * text/csv
 * text/plain
@@ -37,7 +37,7 @@ Som underlag för att skapa egna sökfrågor för mer riktade analyser beskrivs 
 
 #### Organisationer och deras poster
 
-##### Datamodell baserad på originaldata i MODS-format
+##### Datamodellen är baserad på originaldata i MODS-format
 ![]
 (https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_raw_model.png)
 
@@ -90,7 +90,7 @@ WHERE
 }
 LIMIT 100
 ```
-#####Visualiserad sökfråga
+##### Visualiserad sökfråga
 
 
 ![](https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_shortcutted_query.png)
@@ -103,11 +103,11 @@ LIMIT 100
 | Record__oai_lup_lub_lu_se_4696391_1 |	“lu” |
 | Record__oai_lup_lub_lu_se_4690774_1 |	“lu” |
 
-####Förenklad datamodell baserad på sökfråga i MODS-format
+#### Förenklad datamodell baserad på sökfråga i MODS-format
 
 ![](https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_enriched_model.png)
 
-#####Förenklad sökfråga
+##### Förenklad sökfråga
 ```
 PREFIX mods_m: <http://swepub.kb.se/mods/model#>
 SELECT DISTINCT
@@ -127,7 +127,7 @@ FILTER(lang(?_label) = 'sv' )
 }
 LIMIT 100
 ```
-#####Visualiserad sökfråga
+##### Visualiserad sökfråga
 
 [ReportingSites_enriched_query]
 ![](https://github.com/libris/swepub-sparql/blob/master/images/ReportingSites_enriched_query.png)

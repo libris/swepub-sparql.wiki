@@ -2,8 +2,14 @@
 SwePub stödjer i dagsläget utsökning av originaldata. Utsökning av kvalitetssäkrad data, som utgörs av berikad och kontrollerad data, kommer att införas på sikt. Andelen kvalitetssäkrad data motsvarar knappt en fjärdedel av databasen.
 
 ### Åtkomst till länkad data
-Data i SwePub är fritt tillgängligt för åtkomst och återanvändning. Data höstas in enligt SwePub MODS-format och utsökningar mappas från MODS XML. SPARQL endpoint: href=http://user:pw@virhp07.libris.kb.se/sparql-auth. För tillfällig inloggning ange användarnamn ‘user1’ och lösenord ‘guest’. För egna inloggningsuppgifter kontakta Libris kundservice. 
-SPARQL Query Editor: href=http://virhp07.libris.kb.se/sparql-auth
+Data i SwePub är fritt tillgängligt för åtkomst och återanvändning. Data höstas in enligt SwePub MODS-format och utsökningar mappas från MODS XML.  
+
+* SPARQL endpoint: http://user:pw@virhp07.libris.kb.se/sparql-auth  
+
+> För tillfällig inloggning ange användarnamn ‘user1’ och lösenord ‘guest.’  
+För egna inloggningsuppgifter kontakta [Libris kundservice](mailto:libris@kb.se).  
+ 
+* SPARQL Query Editor: http://virhp07.libris.kb.se/sparql-auth
 
 Lista över förenklade MODS-element med benämningar och kommentarer:
 

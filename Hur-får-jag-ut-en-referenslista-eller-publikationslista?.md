@@ -84,7 +84,7 @@ OPTIONAL
 ?Detail2 mods_m:type "issue"^^xsd:string .
 }
 ````
-* Efter OPTIONAL { ?Mods swpa_m:oaType ?_OA } lägg till:  
+* Efter ````OPTIONAL { ?Mods swpa_m:oaType ?_OA }```` lägg till:  
 ````
 ?Mods modsm:hasName ?Name . 
 #START<?name>

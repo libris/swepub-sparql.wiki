@@ -1,4 +1,4 @@
-Här är en lista över de dedupliceringsregler som används inom SwePub för analys och bibliometri.
+Följande är en lista över dedupliceringsregler som används inom SwePub för analys och bibliometri.
 
 
 | Namn | Viktning | Beskrivning | |

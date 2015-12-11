@@ -1,4 +1,4 @@
-I SwePub söktjänst (http://swepub.kb.se) finns möjligheten att ta ut en referenslista från träfflistan eller i enskilda bibliografiska poster via Skapa referenser.
+I SwePub söktjänst <http://swepub.kb.se> finns möjligheten att ta ut en referenslista från träfflistan eller i enskilda bibliografiska poster via Skapa referenser.
 
 Uppgifterna som behövs för att skapa referenser finns även i SwePub för analys och bibliometri. Gör så här för att skapa ett dataunderlag till en publikationslista:
 

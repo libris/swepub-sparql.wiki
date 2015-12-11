@@ -15,6 +15,6 @@ Information kommer.
 
 ## Vanliga frågor
 [[Hur får jag ut en referenslista eller publikationslista?]]   
-[[Hur formulerar jag mina SPARQL-frågor?]]   
+[[Hur formulerar jag mina sökfrågor i SPARQL?]]   
 [[All data är fraktionerad. Hur får jag ut poster med flervärdesfält?]]   
 

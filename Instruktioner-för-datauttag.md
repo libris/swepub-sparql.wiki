@@ -4,12 +4,12 @@ SwePub stödjer i dagsläget utsökning av originaldata. Utsökning av kvalitets
 ### Åtkomst till länkad data
 Data i SwePub är fritt tillgängligt för åtkomst och återanvändning. Data höstas in enligt SwePub MODS-format och utsökningar mappas från MODS XML.  
 
-* SPARQL endpoint: http://user:pw@virhp07.libris.kb.se/sparql-auth  
+* SPARQL endpoint: <http://user:pw@virhp07.libris.kb.se/sparql-auth>  
 
 > För tillfällig inloggning ange användarnamn ‘user1’ och lösenord ‘guest.’  
-För egna inloggningsuppgifter kontakta [Libris kundservice](mailto:libris@kb.se).  
+> För egna inloggningsuppgifter kontakta [Libris kundservice](mailto:libris@kb.se).    
  
-* SPARQL Query Editor: http://virhp07.libris.kb.se/sparql-auth
+* SPARQL Query Editor: <http://virhp07.libris.kb.se/sparql-auth>
 
 Lista över förenklade MODS-element med benämningar och kommentarer:
 
@@ -21,9 +21,9 @@ Lista över förenklade MODS-element med benämningar och kommentarer:
 ### Skapa API av sökfråga
 Ett API skapas enklast baserat på en utsökning som görs i utsökningsformuläret.
 
-1. SPARQL-frågan som ligger till grund för en utsökning visas på resultatsidan under fliken Avancerad utsökning.
+1. SPARQL-frågan som ligger till grund för en utsökning visas på formulärsidan under fliken Avancerad utsökning.
 2. Kopiera sökfrågan och koda den till en URL, till exempel på http://meyerweb.com/eric/tools/dencoder/.
-3. Lägg till följande i början på den skapade URL:en:  http://user:pw@virhp07.libris.kb.se/sparql-auth?query=
+3. Lägg till följande i början på den skapade URL:en: <http://user:pw@virhp07.libris.kb.se/sparql-auth?query=>
 4. Lägg till följande i slutet på den skapade URL:en: &format=text%2Fcsv
 5. Ange önskat format genom att byta ut det fetmarkerade ‘text’ och ‘csv’ enligt alternativen i Lista på tillgängliga format.
 6. Testa API:et genom att klistra in URL:en i webbläsaren eller använd en HTTP-klient för integration med lokalt system. 

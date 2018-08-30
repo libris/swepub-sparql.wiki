@@ -11,10 +11,7 @@ https://github.com/libris/swepub-sparql/blob/master/sparqls/authorityRecords/pub
 
 ### Auktoritetsregister över organisationer
 
-Även registret över organisationer är en prototyp. Använd [formuläret](https://docs.google.com/forms/d/1mh3UCukH9Np6_LvxchYaTIwpGYM2VGquhRsONW17LaE/viewform) för att föreslå en ny organisation. Registrera uppgifter om namn, land och domännamn. Organisationen publiceras i registret efter validering av domännamn.
-
-Registret innehåller även exempel på landsaffiliering för externa upphovspersoner med affiliering till ett utländskt
-lärosäte. Landsaffiliering anges som unknown_3-siffrigkod enligt [ISO3166](http://www.iso.org/iso/home/standards/country_codes.htm), till exempel unknown_USA. 
+Även registret över organisationer är en prototyp. I dagsläget består registret endast av de deltagande organisationerna med uppgifter om  namn, land och domännamn. 
 
 Sparql-frågan för registret över organisationer:  
 https://github.com/libris/swepub-sparql/blob/master/sparqls/authorityRecords/organizations.sparql 

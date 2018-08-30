@@ -1,8 +1,8 @@
 ## INSTRUKTIONER FÖR DATAUTTAG
-SwePub stödjer i dagsläget utsökning av originaldata. Utsökning av kvalitetssäkrad data, som utgörs av berikad och kontrollerad data, kommer att införas på sikt. Andelen kvalitetssäkrad data motsvarar knappt en fjärdedel av databasen.
+Swepub stödjer i dagsläget utsökning av originaldata. Utsökning av kvalitetssäkrad data, som utgörs av berikad och kontrollerad data, kommer att införas på sikt. Andelen kvalitetssäkrad data motsvarar knappt en fjärdedel av databasen.
 
 ### Åtkomst till länkad data
-Data i SwePub är fritt tillgängligt för åtkomst och återanvändning. Data höstas in enligt SwePub MODS-format och utsökningar mappas från MODS XML.  
+Data i Swepub är fritt tillgängligt för åtkomst och återanvändning. Data höstas in enligt Swepub MODS-format och utsökningar mappas från MODS XML.  
 
 * SPARQL endpoint: <http://user:pw@virhp07.libris.kb.se/sparql-auth>  
 
@@ -39,7 +39,7 @@ Ett API skapas enklast baserat på en utsökning som görs i utsökningsformulä
 * application/rdf+xml
 
 ### Skapa sökfråga
-Som underlag för att skapa egna sökfrågor för mer riktade analyser beskrivs delar av datamodellen. Den är strukturerad så att modellen i sin helhet har brutits ner i mindre delar. Varje del fokuserar på ett dataelement och visar praktiska exempel på hur en sökfråga skapas för den specifika delen av data. Se [Datamodell](http://www.kb.se/libris/SwePub/Datamodell/) för en översikt.
+Som underlag för att skapa egna sökfrågor för mer riktade analyser beskrivs delar av datamodellen. Den är strukturerad så att modellen i sin helhet har brutits ner i mindre delar. Varje del fokuserar på ett dataelement och visar praktiska exempel på hur en sökfråga skapas för den specifika delen av data. Se [Datamodell](http://www.kb.se/libris/Swepub/Datamodell/) för en översikt.
 
 #### Organisationer och deras poster
 

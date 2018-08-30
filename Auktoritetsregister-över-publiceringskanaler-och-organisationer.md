@@ -2,7 +2,7 @@ Swepub innehåller två embryon till auktoritetsregister: ett för publiceringsk
 
 ### Auktoritetsregister över publiceringskanaler
 
-En prototyp till ett auktoritetsregister över publiceringskanaler (tidskrifter, monografi- och konferensserier och förlag) är utvecklad av projekt Vidareutveckling av SwePub. Auktoritetsregistret är baserat på innehåll från de norska, finska och danska auktoritetsregistren samt från LIBRIS.
+En prototyp till ett auktoritetsregister över publiceringskanaler (tidskrifter, monografi- och konferensserier och förlag) är utvecklad av projekt Vidareutveckling av Swepub. Auktoritetsregistret är baserat på innehåll från de norska, finska och danska auktoritetsregistren samt från LIBRIS.
 
 Registret är inte komplett i dagsläget och saknar konferensserier, förlag och ca 300 tidskrifter.
 
